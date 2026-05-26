@@ -1,0 +1,23 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        UPDATE jobs\n        SET retry_count = retry_count + 1,\n            status      = 'failed',\n            last_error  = $1,\n            updated_at  = NOW()\n        WHERE id = $2\n        RETURNING retry_count\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "retry_count",
+        "type_info": "Int4"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Uuid"
+      ]
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "8e01acefd51636bfd37b1281bd6c269b875374538fa2d6c44b26ddb0c68bc52d"
+}

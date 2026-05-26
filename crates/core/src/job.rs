@@ -16,6 +16,7 @@ pub enum JobStatus {
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum JobPayload {
     SendEmail {
+        from: Option<String>,
         to: String,
         subject: String,
         body: String,

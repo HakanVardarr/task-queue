@@ -11,3 +11,5 @@ uuid = { workspace = true }
 chrono = { workspace = true }
 fred = { workspace = true, features = ["i-streams"] }
 tokio = { workspace = true }
+sqlx = { workspace = true }
+prometheus = { workspace = true }
