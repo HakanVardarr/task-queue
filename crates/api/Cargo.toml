@@ -1,0 +1,17 @@
+[package]
+name = "api"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+task-core = { path = "../core" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+fred = { workspace = true }
+axum = { version = "0.8.9" }
+uuid = { workspace = true }
+chrono = { workspace = true }
+tracing-subscriber = { workspace = true }
